@@ -1,0 +1,9 @@
+# secrets
+.env
+.env.*
+credentials/
+token.json
+
+# temp & deps
+tmp/
+node_modules/
